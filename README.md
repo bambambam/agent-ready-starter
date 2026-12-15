@@ -39,4 +39,4 @@ The hook matches patterns. It reduces accidents; it is not a security boundary a
 
 ## Want more?
 
-<Optional link to the paid kit: 8 CLAUDE.md templates, 10 subagents, 8 hooks with tests, 6 skills, 3 MCP server starters and a guide to long autonomous sessions.>
+[Get the full kit](https://buy.polar.sh/polar_cl_tyDqqBOMVQPAXDY26p2dKstUMHyUnleCGuNUU1oGmRK) for $39 USD, a one-time purchase: 8 CLAUDE.md templates, 10 subagents, 8 hooks with tests, 6 skills, 3 MCP server starters and a guide to long autonomous sessions.
