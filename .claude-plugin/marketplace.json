@@ -1,0 +1,14 @@
+{
+  "name": "lintel-labs",
+  "owner": { "name": "Lintel Labs" },
+  "description": "Free Claude Code starters from Lintel Labs.",
+  "plugins": [
+    {
+      "name": "agent-ready-starter",
+      "source": "./plugins/agent-ready-starter",
+      "description": "A code-review subagent and a hook that blocks API keys and tokens from being written into your code.",
+      "category": "security",
+      "tags": ["code-review", "secrets", "hooks"]
+    }
+  ]
+}

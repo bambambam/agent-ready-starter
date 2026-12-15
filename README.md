@@ -15,7 +15,17 @@ Copy what you want, change it, and keep it. MIT licensed.
 | `.claude/hooks/block_secrets.py` | A PreToolUse hook that blocks writes and shell commands containing things that look like AWS, GitHub, Anthropic, OpenAI, Slack, Stripe or Google keys, private keys, or hard-coded passwords. Placeholders like `your_api_key` are allowed. |
 | `.claude/settings.json` | Wires the hook and denies reading or editing `.env` files. |
 
-## Install
+## Install as a plugin
+
+In Claude Code (2.1.275 or later):
+
+```
+/plugin install agent-ready-starter --marketplace bambambam/agent-ready-starter
+```
+
+This adds the code-review subagent and the secret-blocking hook. The `.env` permission rules are not part of the plugin; copy them from `.claude/settings.json` if you want them.
+
+## Install by copying files
 
 ```bash
 # from your project root

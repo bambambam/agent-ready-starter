@@ -1,0 +1,11 @@
+{
+  "name": "agent-ready-starter",
+  "displayName": "Agent-Ready Starter",
+  "version": "0.1.0",
+  "description": "A code-review subagent and a hook that blocks API keys and tokens from being written into your code.",
+  "author": { "name": "Lintel Labs" },
+  "homepage": "https://github.com/bambambam/agent-ready-starter",
+  "repository": "https://github.com/bambambam/agent-ready-starter",
+  "license": "MIT",
+  "keywords": ["code-review", "secrets", "hooks", "security", "subagent"]
+}
